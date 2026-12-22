@@ -1,6 +1,6 @@
 /**
  * Raker Daya Motor 2027 — Unstoppable Growing
- * Modern Vanilla JS (No jQuery) + GSAP ScrollTrigger + GLightbox
+ * Vanilla JS + GSAP ScrollTrigger + GLightbox
  */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 /* ==========================================================================
-   1. PRELOADER (Fast & Smooth)
+   1. PRELOADER
    ========================================================================== */
 function initPreloader() {
   const preloader = document.getElementById("preloader");
