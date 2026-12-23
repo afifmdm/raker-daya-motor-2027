@@ -181,7 +181,7 @@ body.preloader-site {
 }
 
 .brand-logo-dm {
-  height: 36px;
+  height: 45px;
   width: auto;
 }
 
@@ -192,7 +192,7 @@ body.preloader-site {
 }
 
 .brand-logo-2027 {
-  height: 38px;
+  height: 50px;
   width: auto;
 }
 
@@ -555,101 +555,99 @@ body.preloader-site {
   box-shadow: var(--shadow-sm);
 }
 
-/* Hero Skyline Blending with Progressive Top Blur & Seamless Bottom Fade */
-.hero-skyline-wrap {
-  position: relative;
-  width: 100%;
-  margin-top: -76px;
-  z-index: 2;
-  pointer-events: none;
-}
-
-.hero-skyline-wrap::before {
-  content: "";
+/* Metallic Silver Wave Background Layer */
+.hero-wave-wrap {
   position: absolute;
-  top: 0;
   left: 0;
   right: 0;
-  height: 54%;
-  background: linear-gradient(
-    to bottom,
-    rgba(228, 235, 244, 0.94) 0%,
-    rgba(232, 238, 245, 0.56) 44%,
-    rgba(232, 238, 245, 0) 100%
-  );
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  bottom: 0;
+  z-index: 1;
+  pointer-events: none;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.hero-wave-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 220px;
+  object-fit: cover;
+  object-position: bottom center;
+  opacity: 0.72;
   -webkit-mask-image: linear-gradient(
     to bottom,
-    #000 0%,
-    rgba(0, 0, 0, 0.72) 48%,
-    transparent 100%
+    transparent 0%,
+    rgba(0, 0, 0, 0.65) 28%,
+    #000 62%,
+    #000 100%
   );
   mask-image: linear-gradient(
     to bottom,
-    #000 0%,
-    rgba(0, 0, 0, 0.72) 48%,
-    transparent 100%
+    transparent 0%,
+    rgba(0, 0, 0, 0.65) 28%,
+    #000 62%,
+    #000 100%
   );
-  z-index: 2;
 }
 
-.hero-skyline-wrap::after {
+/* Hero Landmark Illustration Blending with Seamless Bottom Fade */
+.hero-landmark-wrap {
+  position: relative;
+  width: 100%;
+  margin-top: -115px;
+  z-index: 2;
+  pointer-events: none;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.hero-landmark-wrap::after {
   content: "";
   position: absolute;
   bottom: 0;
   left: 0;
   right: 0;
-  height: 28%;
+  height: 24%;
   background: linear-gradient(
     to top,
     var(--color-third) 0%,
-    rgba(247, 247, 247, 0.72) 48%,
+    rgba(247, 247, 247, 0.78) 42%,
     rgba(247, 247, 247, 0) 100%
   );
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
-  -webkit-mask-image: linear-gradient(
-    to top,
-    #000 0%,
-    rgba(0, 0, 0, 0.55) 55%,
-    transparent 100%
-  );
-  mask-image: linear-gradient(
-    to top,
-    #000 0%,
-    rgba(0, 0, 0, 0.55) 55%,
-    transparent 100%
-  );
   z-index: 2;
+  pointer-events: none;
 }
 
-.hero-skyline-img {
+.hero-landmark-img {
   display: block;
   width: 100%;
-  max-height: 390px;
-  object-fit: cover;
+  max-width: 1680px;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
   object-position: bottom center;
-  opacity: 0.92;
-  -webkit-mask-image: linear-gradient(
-    to bottom,
-    transparent 0%,
-    rgba(0, 0, 0, 0.32) 22%,
-    rgba(0, 0, 0, 0.86) 48%,
-    #000 72%
-  );
-  mask-image: linear-gradient(
-    to bottom,
-    transparent 0%,
-    rgba(0, 0, 0, 0.32) 22%,
-    rgba(0, 0, 0, 0.86) 48%,
-    #000 72%
-  );
+  opacity: 0.96;
+  filter: drop-shadow(0 10px 24px rgba(7, 54, 81, 0.08));
+}
+
+@media (max-width: 991.98px) {
+  .hero-wave-img {
+    min-height: 180px;
+    opacity: 0.55;
+  }
+  .hero-landmark-wrap {
+    margin-top: -64px;
+  }
 }
 
 @media (max-width: 576px) {
-  .hero-skyline-wrap {
-    margin-top: -42px;
+  .hero-wave-img {
+    min-height: 140px;
+    opacity: 0.45;
+  }
+  .hero-landmark-wrap {
+    margin-top: -28px;
   }
   .hero-theme-logo {
     max-width: 240px;
